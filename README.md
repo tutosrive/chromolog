@@ -4,9 +4,12 @@
   <a href="https://github.com/sponsors/tutosrive" target="_blank">
   <img src="https://img.shields.io/badge/Sponsor-%F0%9F%92%96%20Dev2Forge-blue?style=for-the-badge&logo=github" alt="Sponsor me on GitHub">
 </a>
-  <a href="https://ko-fi.com/D1D61GNZR1" target="_blank">
-  <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Sponsor me on Ko-Fi">
-</a>
+<a href="https://www.buymeacoffee.com/tutosrive">
+    <img 
+      src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/others/bmc-button.svg"
+      width="110px"
+      alt="Buy me a coffee button">
+  </a>
 </div>
 
 ---
@@ -26,6 +29,8 @@
     <a href="https://raw.githubusercontent.com/tutosrive/chromolog/main/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/tutosrive/chromolog"></a>
   </div>
 
+---
+
 ```shell
 pip install chromolog
 ```
@@ -33,7 +38,7 @@ pip install chromolog
 
 Imprima mensajes por consola coloridos y distinguidos de los demás, tenga un formato de salida por consola más elegante y vívido según lo prefiera, ya sea un mensaje de `error` o un mensaje de operación finalizada (`success`).
 
-Visite: https://docs.dev2forge.software/chromolog/ para más detalles
+Visite: https://docs.dev2forge.software/chromolog/ para más detalles ó [deepwiki](https://deepwiki.com/tutosrive/chromolog)
 
 > Descarga nuestro nuevo proyecto: [`pip install bridgex`](https://github.com/Dev2Forge/bridgex)
 > <div align="center"><img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/dev2forge/pymd/bridgex/preview-1-main.png" width="200"></div>
