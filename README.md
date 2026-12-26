@@ -24,7 +24,7 @@
     <!-- Python versions supported -->
     <a href="https://python.org/"><img alt="PyPI - Python Version" src="https://img.shields.io/pypi/pyversions/chromolog"></a> 
     <!-- Author -->
-    <a href="https://github.com/tutosrive"><img alt="Static Badge" src="https://img.shields.io/badge/Tutos%20Rive-Author-brightgreen"></a>
+    <a href="https://github.com/tutosrive"><img alt="Static Badge" src="https://img.shields.io/badge/tutosrive-Author-brightgreen"></a>
     <!-- Licencia -->
     <a href="https://raw.githubusercontent.com/tutosrive/chromolog/main/LICENSE"><img alt="GitHub License" src="https://img.shields.io/github/license/tutosrive/chromolog"></a>
   </div>
