@@ -38,10 +38,10 @@ pip install chromolog
 
 Imprima mensajes por consola coloridos y distinguidos de los demás, tenga un formato de salida por consola más elegante y vívido según lo prefiera, ya sea un mensaje de `error` o un mensaje de operación finalizada (`success`).
 
-Visite: https://docs.dev2forge.software/chromolog/ para más detalles ó [deepwiki](https://deepwiki.com/tutosrive/chromolog)
+Visite: https://docs.tutosrive.is-a.dev/chromolog para más detalles ó [deepwiki](https://deepwiki.com/tutosrive/chromolog)
 
-> Descarga nuestro nuevo proyecto: [`pip install bridgex`](https://github.com/Dev2Forge/bridgex)
-> <div align="center"><img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/dev2forge/pymd/bridgex/preview-1-main.png" width="200"></div>
+> Descarga nuestro nuevo proyecto: [`pip install bridgex`](https://github.com/tutosrive/bridgex)
+> <div align="center"><img src="https://cdn.jsdelivr.net/gh/tutosrive/images-projects-srm-trg@main/tutosrive/pymd/bridgex/preview-1-main.png" width="200"></div>
 
 # Inicialización
 
@@ -83,6 +83,6 @@ Visite: https://docs.dev2forge.software/chromolog/ para más detalles ó [deepwi
 - `v0.1.0`: Primera versión funcional.
 
 Si desea conocer más acerca de, visite:
-- [Web de soporte](https://docs.dev2forge.software/chromolog/)
+- [Web de soporte](https://docs.tutosrive.is-a.dev/chromolog)
 - [Web pypi.org](https://pypi.org/project/chromolog/)
-- [Github project](https://github.com/Dev2Forge/chromolog/)
+- [Github project](https://github.com/tutosrive/chromolog/)
